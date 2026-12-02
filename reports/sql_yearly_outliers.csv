@@ -1,0 +1,26 @@
+commodity_name,year,total_days,avg_usd_mt,iqr_outlier_days,return_spike_days,volatility_flag
+Corn,2022,251,273.17,0,6,Elevated Volatility
+Corn,2023,250,221.92,0,7,Elevated Volatility
+Corn,2024,252,166.85,0,1,Normal Regime
+Corn,2025,251,172.56,0,1,Normal Regime
+Corn,2026,231,178.97,0,1,Normal Regime
+Live_Cattle,2022,251,3128.43,0,2,Normal Regime
+Live_Cattle,2023,250,3805.64,0,4,Normal Regime
+Live_Cattle,2024,252,4049.05,0,4,Normal Regime
+Live_Cattle,2025,251,4826.96,0,4,Normal Regime
+Live_Cattle,2026,230,5179.52,0,3,Normal Regime
+Soybeans,2022,251,569.77,0,7,Elevated Volatility
+Soybeans,2023,250,519.68,0,2,Normal Regime
+Soybeans,2024,252,404.77,0,1,Normal Regime
+Soybeans,2025,251,381.67,0,1,Normal Regime
+Soybeans,2026,231,435.71,0,2,Normal Regime
+Sugar,2022,251,414.95,0,1,Normal Regime
+Sugar,2023,251,531.13,7,5,Elevated Volatility
+Sugar,2024,252,457.31,0,3,Normal Regime
+Sugar,2025,252,373.5,0,2,Normal Regime
+Sugar,2026,231,350.67,0,4,Normal Regime
+Wheat,2022,251,331.31,79,9,Elevated Volatility
+Wheat,2023,250,236.62,0,2,Normal Regime
+Wheat,2024,252,210.33,0,0,Normal Regime
+Wheat,2025,251,195.71,0,0,Normal Regime
+Wheat,2026,231,226.43,0,3,Normal Regime

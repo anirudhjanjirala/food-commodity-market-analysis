@@ -1,0 +1,16 @@
+# AI-Assisted Research Verification Log
+
+This log documents how AI tools were used to accelerate secondary commodity research and SQL/Python drafting, along with **manual verification** against primary sources (USDA, Meat & Livestock Australia, and exchange futures data).
+
+| Date Checked | Topic / Commodity | AI-Generated Summary / Claim | Primary Source & Date | Verification Status | Analyst Findings & Corrections |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | Global Wheat Supply | AI noted improved wheat production prospects in Australia, Argentina, Ukraine, and Canada pushing global wheat ending stocks higher. | USDA WASDE (2025/26 – 2026/27 Global Outlook, `usda.gov`) | **Verified (Qualitative)** | Confirmed favorable moisture boosted Southern Hemisphere harvests (Australia/Argentina) and higher production outpaced consumption growth. Exact MMT ending-stock deltas require checking the latest monthly WASDE PDF table before citing in a sourcing bid. |
+| 2026-12-02 | Global Soybean Crush & Stocks | AI summarized that global soybean crush remains strong due to biofuel demand, keeping stock-to-use cushions tighter than coarse grains. | USDA WASDE / Oilseeds Outlook (`usda.gov`) | **Verified (Directional)** | Confirmed U.S. yield performance and robust crush demand in China, Argentina, and U.S. biofuel processing; South American (Brazil/Argentina) export competition remains a key price swing factor. |
+| 2026-12-02 | Australian Beef Production | AI claimed Australian beef production is projected at record levels above 3 million tonnes carcase weight (cwt) with adult slaughter peaking near 9.6 million head. | Meat & Livestock Australia (MLA) Cattle & Beef Projections (`mla.com.au`) | **Verified** | Confirmed MLA forecast (>3.0M tonnes cwt production, 9.6M head slaughter up from 9.3M in 2025, average carcase weight ~313 kg, and national herd ~30.8M head). |
+| 2026-12-02 | Beef Export Headwinds | AI stated Australia beef exports hit ~2.4M tonnes despite zero-tariff restrictions. | MLA / AMPC / AHDB Market Updates (`mla.com.au`, `ahdb.org.uk`) | **Partially Verified (Flagged)** | Export demand is strong (~2.4M tonnes forecast), **however** safeguard/quota triggers in China and bilateral quota exhaustion in South Korea caused tariff applications mid-year. Corrected wording to avoid overstating tariff-free access. |
+| 2026-12-02 | Futures Price & FX Calculations | AI drafted initial Pandas conversion multipliers for bushels and pounds to metric tons. | CBOT / ICE Contract Specifications & Yahoo Finance (`ZW=F`, `ZC=F`, `ZS=F`, `SB=F`, `LE=F`) | **Verified & Tested** | Independently checked conversion constants (`36.7437 bu/MT` for Wheat/Soybeans, `39.3680 bu/MT` for Corn, `2204.6226 lb/MT` for Sugar/Cattle) and validated SQL monthly/quarterly aggregations against raw CSVs. |
+
+## Verification Standard Followed
+1. **Never cite unverified AI numbers**: Every directional claim or figure is checked against USDA/MLA primary releases or computed directly from cleaned exchange data.
+2. **Record source and date**: All external claims carry source domain and check date.
+3. **Flag conflicting or incomplete evidence**: Quota/tariff nuances and unverified MMT sub-table figures are explicitly marked before inclusion in the Weekly Market Note.
