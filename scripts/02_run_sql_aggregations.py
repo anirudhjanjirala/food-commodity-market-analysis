@@ -1,4 +1,4 @@
-"""Execute SQL aggregation queries against SQLite and export CSV reports."""
+"""Execute all SQL aggregation queries and export CSV reports."""
 
 from pathlib import Path
 import sqlite3
@@ -13,7 +13,6 @@ def main() -> None:
     reports_dir.mkdir(parents=True, exist_ok=True)
 
     raw_sql = sql_path.read_text(encoding="utf-8")
-    # Split on ';' and drop comment-only blocks
     statements = [
         stmt.strip()
         for stmt in raw_sql.split(";")
@@ -22,9 +21,13 @@ def main() -> None:
 
     output_names = [
         "sql_monthly_summary.csv",
-        "sql_quarterly_summary.csv",
+        "sql_quarterly_fx_attribution.csv",
         "sql_yearly_outliers.csv",
+        "sql_top_spike_events.csv",
+        "sql_production_trade_summary.csv",
     ]
+    if len(statements) != len(output_names):
+        raise RuntimeError(f"Expected {len(output_names)} SQL statements, found {len(statements)}")
 
     with sqlite3.connect(db_path) as conn:
         for stmt, fname in zip(statements, output_names):

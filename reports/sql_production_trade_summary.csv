@@ -1,0 +1,8 @@
+country_iso3,country_name,market_role,latest_prod_year,cereal_production_mmt,cereal_yield_kg_ha,latest_trade_year,food_exports_pct,food_imports_pct,net_food_trade_balance_pp
+CHN,China,Major Importer (Soybeans/Beef/Grains),2024,651.36,6495.0,2025,2.34,8.01,-5.67
+USA,United States,Major Exporter (Grains/Oilseeds/Beef),2024,454.99,8414.0,2025,8.98,6.7,2.28
+IND,India,Major Producer & Exporter (Sugar/Rice) / Importer (Veg Oils),2024,391.12,3633.0,2025,11.86,4.99,6.87
+BRA,Brazil,Major Exporter (Soybeans/Corn/Sugar/Beef),2024,138.98,5003.0,2025,40.73,5.53,35.2
+ARG,Argentina,Major Exporter (Soybeans/Corn/Wheat),2024,85.73,4854.0,2025,50.15,7.81,42.34
+UKR,Ukraine,Major Exporter (Wheat/Corn),2024,55.65,5148.0,2024,58.69,10.49,48.21
+AUS,Australia,Major Exporter (Wheat/Beef),2024,52.35,2690.0,2025,13.74,6.51,7.22

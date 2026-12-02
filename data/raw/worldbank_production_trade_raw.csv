@@ -1,0 +1,209 @@
+country_iso3,country_name,year,indicator_code,metric_name,value,source
+ARG,Argentina,2018,AG.PRD.CREL.MT,cereal_production_mt,71533692.0,World Bank Open Data API
+ARG,Argentina,2019,AG.PRD.CREL.MT,cereal_production_mt,83934093.63,World Bank Open Data API
+ARG,Argentina,2020,AG.PRD.CREL.MT,cereal_production_mt,83569977.83,World Bank Open Data API
+ARG,Argentina,2021,AG.PRD.CREL.MT,cereal_production_mt,92198347.34,World Bank Open Data API
+ARG,Argentina,2022,AG.PRD.CREL.MT,cereal_production_mt,81989897.27,World Bank Open Data API
+ARG,Argentina,2023,AG.PRD.CREL.MT,cereal_production_mt,65403921.54,World Bank Open Data API
+ARG,Argentina,2024,AG.PRD.CREL.MT,cereal_production_mt,85727345.71,World Bank Open Data API
+ARG,Argentina,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4662.9,World Bank Open Data API
+ARG,Argentina,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5261.5,World Bank Open Data API
+ARG,Argentina,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5139.8,World Bank Open Data API
+ARG,Argentina,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5410.4,World Bank Open Data API
+ARG,Argentina,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4821.7,World Bank Open Data API
+ARG,Argentina,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3992.9,World Bank Open Data API
+ARG,Argentina,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4854.2,World Bank Open Data API
+ARG,Argentina,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,54.4522,World Bank Open Data API
+ARG,Argentina,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,58.7656,World Bank Open Data API
+ARG,Argentina,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,64.8864,World Bank Open Data API
+ARG,Argentina,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,54.008,World Bank Open Data API
+ARG,Argentina,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,59.9214,World Bank Open Data API
+ARG,Argentina,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,52.7268,World Bank Open Data API
+ARG,Argentina,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,48.9981,World Bank Open Data API
+ARG,Argentina,2025,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,50.1462,World Bank Open Data API
+ARG,Argentina,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.8654,World Bank Open Data API
+ARG,Argentina,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.4878,World Bank Open Data API
+ARG,Argentina,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.7656,World Bank Open Data API
+ARG,Argentina,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,7.5334,World Bank Open Data API
+ARG,Argentina,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.9082,World Bank Open Data API
+ARG,Argentina,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,10.6684,World Bank Open Data API
+ARG,Argentina,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,9.0835,World Bank Open Data API
+ARG,Argentina,2025,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,7.808,World Bank Open Data API
+AUS,Australia,2018,AG.PRD.CREL.MT,cereal_production_mt,29989113.0,World Bank Open Data API
+AUS,Australia,2019,AG.PRD.CREL.MT,cereal_production_mt,27435471.58,World Bank Open Data API
+AUS,Australia,2020,AG.PRD.CREL.MT,cereal_production_mt,49332133.0,World Bank Open Data API
+AUS,Australia,2021,AG.PRD.CREL.MT,cereal_production_mt,54958515.44,World Bank Open Data API
+AUS,Australia,2022,AG.PRD.CREL.MT,cereal_production_mt,59607882.55,World Bank Open Data API
+AUS,Australia,2023,AG.PRD.CREL.MT,cereal_production_mt,43120957.25,World Bank Open Data API
+AUS,Australia,2024,AG.PRD.CREL.MT,cereal_production_mt,52350446.71,World Bank Open Data API
+AUS,Australia,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,1818.2,World Bank Open Data API
+AUS,Australia,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,1665.8,World Bank Open Data API
+AUS,Australia,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,2515.9,World Bank Open Data API
+AUS,Australia,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,2817.0,World Bank Open Data API
+AUS,Australia,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3277.8,World Bank Open Data API
+AUS,Australia,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,2690.9,World Bank Open Data API
+AUS,Australia,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,2689.7,World Bank Open Data API
+AUS,Australia,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.8415,World Bank Open Data API
+AUS,Australia,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.0198,World Bank Open Data API
+AUS,Australia,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.3492,World Bank Open Data API
+AUS,Australia,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.1026,World Bank Open Data API
+AUS,Australia,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.0328,World Bank Open Data API
+AUS,Australia,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.6335,World Bank Open Data API
+AUS,Australia,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,12.073,World Bank Open Data API
+AUS,Australia,2025,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,13.7365,World Bank Open Data API
+AUS,Australia,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.5259,World Bank Open Data API
+AUS,Australia,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,7.1647,World Bank Open Data API
+AUS,Australia,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,7.5977,World Bank Open Data API
+AUS,Australia,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.4442,World Bank Open Data API
+AUS,Australia,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.1495,World Bank Open Data API
+AUS,Australia,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.1227,World Bank Open Data API
+AUS,Australia,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.4477,World Bank Open Data API
+AUS,Australia,2025,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.5147,World Bank Open Data API
+BRA,Brazil,2018,AG.PRD.CREL.MT,cereal_production_mt,103259697.62,World Bank Open Data API
+BRA,Brazil,2019,AG.PRD.CREL.MT,cereal_production_mt,121202029.78,World Bank Open Data API
+BRA,Brazil,2020,AG.PRD.CREL.MT,cereal_production_mt,125585148.34,World Bank Open Data API
+BRA,Brazil,2021,AG.PRD.CREL.MT,cereal_production_mt,111985318.13,World Bank Open Data API
+BRA,Brazil,2022,AG.PRD.CREL.MT,cereal_production_mt,135743835.43,World Bank Open Data API
+BRA,Brazil,2023,AG.PRD.CREL.MT,cereal_production_mt,155877081.97,World Bank Open Data API
+BRA,Brazil,2024,AG.PRD.CREL.MT,cereal_production_mt,138980898.51,World Bank Open Data API
+BRA,Brazil,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4806.5,World Bank Open Data API
+BRA,Brazil,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5321.3,World Bank Open Data API
+BRA,Brazil,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5255.3,World Bank Open Data API
+BRA,Brazil,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4479.0,World Bank Open Data API
+BRA,Brazil,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4907.5,World Bank Open Data API
+BRA,Brazil,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5336.5,World Bank Open Data API
+BRA,Brazil,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5002.6,World Bank Open Data API
+BRA,Brazil,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,34.6388,World Bank Open Data API
+BRA,Brazil,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,34.5257,World Bank Open Data API
+BRA,Brazil,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,38.9095,World Bank Open Data API
+BRA,Brazil,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,34.7772,World Bank Open Data API
+BRA,Brazil,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,39.5274,World Bank Open Data API
+BRA,Brazil,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,42.0865,World Bank Open Data API
+BRA,Brazil,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,40.3549,World Bank Open Data API
+BRA,Brazil,2025,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,40.729,World Bank Open Data API
+BRA,Brazil,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.3845,World Bank Open Data API
+BRA,Brazil,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.3903,World Bank Open Data API
+BRA,Brazil,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.3001,World Bank Open Data API
+BRA,Brazil,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.4337,World Bank Open Data API
+BRA,Brazil,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,4.908,World Bank Open Data API
+BRA,Brazil,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.364,World Bank Open Data API
+BRA,Brazil,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.7122,World Bank Open Data API
+BRA,Brazil,2025,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.5251,World Bank Open Data API
+CHN,China,2018,AG.PRD.CREL.MT,cereal_production_mt,608882194.21,World Bank Open Data API
+CHN,China,2019,AG.PRD.CREL.MT,cereal_production_mt,612711473.47,World Bank Open Data API
+CHN,China,2020,AG.PRD.CREL.MT,cereal_production_mt,615323961.68,World Bank Open Data API
+CHN,China,2021,AG.PRD.CREL.MT,cereal_production_mt,631548529.7,World Bank Open Data API
+CHN,China,2022,AG.PRD.CREL.MT,cereal_production_mt,632097501.8,World Bank Open Data API
+CHN,China,2023,AG.PRD.CREL.MT,cereal_production_mt,640582735.05,World Bank Open Data API
+CHN,China,2024,AG.PRD.CREL.MT,cereal_production_mt,651355743.38,World Bank Open Data API
+CHN,China,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6126.3,World Bank Open Data API
+CHN,China,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6278.7,World Bank Open Data API
+CHN,China,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6298.4,World Bank Open Data API
+CHN,China,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6323.7,World Bank Open Data API
+CHN,China,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6386.0,World Bank Open Data API
+CHN,China,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6424.4,World Bank Open Data API
+CHN,China,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,6494.7,World Bank Open Data API
+CHN,China,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.9106,World Bank Open Data API
+CHN,China,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.8745,World Bank Open Data API
+CHN,China,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.6897,World Bank Open Data API
+CHN,China,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.3228,World Bank Open Data API
+CHN,China,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.3002,World Bank Open Data API
+CHN,China,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.4563,World Bank Open Data API
+CHN,China,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.4268,World Bank Open Data API
+CHN,China,2025,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,2.3437,World Bank Open Data API
+CHN,China,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.1891,World Bank Open Data API
+CHN,China,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,7.0282,World Bank Open Data API
+CHN,China,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.2102,World Bank Open Data API
+CHN,China,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.1197,World Bank Open Data API
+CHN,China,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.5099,World Bank Open Data API
+CHN,China,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.9841,World Bank Open Data API
+CHN,China,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.1075,World Bank Open Data API
+CHN,China,2025,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.0139,World Bank Open Data API
+IND,India,2018,AG.PRD.CREL.MT,cereal_production_mt,320692531.88,World Bank Open Data API
+IND,India,2019,AG.PRD.CREL.MT,cereal_production_mt,323957437.96,World Bank Open Data API
+IND,India,2020,AG.PRD.CREL.MT,cereal_production_mt,341446939.74,World Bank Open Data API
+IND,India,2021,AG.PRD.CREL.MT,cereal_production_mt,355529808.53,World Bank Open Data API
+IND,India,2022,AG.PRD.CREL.MT,cereal_production_mt,353766052.45,World Bank Open Data API
+IND,India,2023,AG.PRD.CREL.MT,cereal_production_mt,373583926.89,World Bank Open Data API
+IND,India,2024,AG.PRD.CREL.MT,cereal_production_mt,391123857.84,World Bank Open Data API
+IND,India,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3301.1,World Bank Open Data API
+IND,India,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3394.1,World Bank Open Data API
+IND,India,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3391.0,World Bank Open Data API
+IND,India,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3527.9,World Bank Open Data API
+IND,India,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3564.0,World Bank Open Data API
+IND,India,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3602.0,World Bank Open Data API
+IND,India,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,3632.5,World Bank Open Data API
+IND,India,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,10.501,World Bank Open Data API
+IND,India,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,10.4145,World Bank Open Data API
+IND,India,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,12.7734,World Bank Open Data API
+IND,India,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.3193,World Bank Open Data API
+IND,India,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.1374,World Bank Open Data API
+IND,India,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.013,World Bank Open Data API
+IND,India,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.1281,World Bank Open Data API
+IND,India,2025,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.8598,World Bank Open Data API
+IND,India,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,3.8522,World Bank Open Data API
+IND,India,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,3.973,World Bank Open Data API
+IND,India,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.4857,World Bank Open Data API
+IND,India,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.0525,World Bank Open Data API
+IND,India,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,4.6875,World Bank Open Data API
+IND,India,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,4.6991,World Bank Open Data API
+IND,India,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.0612,World Bank Open Data API
+IND,India,2025,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,4.9878,World Bank Open Data API
+UKR,Ukraine,2018,AG.PRD.CREL.MT,cereal_production_mt,69154567.78,World Bank Open Data API
+UKR,Ukraine,2019,AG.PRD.CREL.MT,cereal_production_mt,74481803.68,World Bank Open Data API
+UKR,Ukraine,2020,AG.PRD.CREL.MT,cereal_production_mt,64374797.76,World Bank Open Data API
+UKR,Ukraine,2021,AG.PRD.CREL.MT,cereal_production_mt,85368634.79,World Bank Open Data API
+UKR,Ukraine,2022,AG.PRD.CREL.MT,cereal_production_mt,53536000.57,World Bank Open Data API
+UKR,Ukraine,2023,AG.PRD.CREL.MT,cereal_production_mt,59318005.32,World Bank Open Data API
+UKR,Ukraine,2024,AG.PRD.CREL.MT,cereal_production_mt,55651880.0,World Bank Open Data API
+UKR,Ukraine,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4850.3,World Bank Open Data API
+UKR,Ukraine,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4978.3,World Bank Open Data API
+UKR,Ukraine,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4295.6,World Bank Open Data API
+UKR,Ukraine,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5454.6,World Bank Open Data API
+UKR,Ukraine,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,4614.2,World Bank Open Data API
+UKR,Ukraine,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5578.1,World Bank Open Data API
+UKR,Ukraine,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,5147.7,World Bank Open Data API
+UKR,Ukraine,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,39.1258,World Bank Open Data API
+UKR,Ukraine,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,43.9927,World Bank Open Data API
+UKR,Ukraine,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,44.8678,World Bank Open Data API
+UKR,Ukraine,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,40.3189,World Bank Open Data API
+UKR,Ukraine,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,52.6693,World Bank Open Data API
+UKR,Ukraine,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,60.329,World Bank Open Data API
+UKR,Ukraine,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,58.6935,World Bank Open Data API
+UKR,Ukraine,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,8.5744,World Bank Open Data API
+UKR,Ukraine,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,9.1713,World Bank Open Data API
+UKR,Ukraine,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,11.7869,World Bank Open Data API
+UKR,Ukraine,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,10.5646,World Bank Open Data API
+UKR,Ukraine,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,10.4824,World Bank Open Data API
+UKR,Ukraine,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,10.618,World Bank Open Data API
+UKR,Ukraine,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,10.4875,World Bank Open Data API
+USA,United States,2018,AG.PRD.CREL.MT,cereal_production_mt,439710828.46,World Bank Open Data API
+USA,United States,2019,AG.PRD.CREL.MT,cereal_production_mt,420873692.84,World Bank Open Data API
+USA,United States,2020,AG.PRD.CREL.MT,cereal_production_mt,433259869.82,World Bank Open Data API
+USA,United States,2021,AG.PRD.CREL.MT,cereal_production_mt,450200713.33,World Bank Open Data API
+USA,United States,2022,AG.PRD.CREL.MT,cereal_production_mt,408899960.3,World Bank Open Data API
+USA,United States,2023,AG.PRD.CREL.MT,cereal_production_mt,462631157.55,World Bank Open Data API
+USA,United States,2024,AG.PRD.CREL.MT,cereal_production_mt,454987916.06,World Bank Open Data API
+USA,United States,2018,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8196.0,World Bank Open Data API
+USA,United States,2019,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8005.5,World Bank Open Data API
+USA,United States,2020,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8144.8,World Bank Open Data API
+USA,United States,2021,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8246.5,World Bank Open Data API
+USA,United States,2022,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8065.8,World Bank Open Data API
+USA,United States,2023,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8330.0,World Bank Open Data API
+USA,United States,2024,AG.YLD.CREL.KG,cereal_yield_kg_per_ha,8413.5,World Bank Open Data API
+USA,United States,2018,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,9.4012,World Bank Open Data API
+USA,United States,2019,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,9.3298,World Bank Open Data API
+USA,United States,2020,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.4911,World Bank Open Data API
+USA,United States,2021,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,11.1491,World Bank Open Data API
+USA,United States,2022,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,10.2695,World Bank Open Data API
+USA,United States,2023,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,9.5465,World Bank Open Data API
+USA,United States,2024,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,9.4504,World Bank Open Data API
+USA,United States,2025,TX.VAL.FOOD.ZS.UN,food_exports_pct_merchandise,8.9808,World Bank Open Data API
+USA,United States,2018,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,5.9568,World Bank Open Data API
+USA,United States,2019,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.1802,World Bank Open Data API
+USA,United States,2020,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.7743,World Bank Open Data API
+USA,United States,2021,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.6117,World Bank Open Data API
+USA,United States,2022,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.6338,World Bank Open Data API
+USA,United States,2023,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.7827,World Bank Open Data API
+USA,United States,2024,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.9325,World Bank Open Data API
+USA,United States,2025,TM.VAL.FOOD.ZS.UN,food_imports_pct_merchandise,6.7042,World Bank Open Data API

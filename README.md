@@ -1,46 +1,48 @@
 # Food Commodity Market Analysis
 
-End-to-end commodity market data engineering, SQL aggregation, Excel reporting, and AI-verified market intelligence built for food supply-chain decision-making.
+End-to-end agricultural commodity market engineering, SQL analytics with FX attribution, automated data-quality testing (`pytest`), Excel executive dashboards, and primary-source-verified market reporting.
 
 ## Project Objective
-Transform raw multi-source agricultural futures and FX data into standardized, QA-checked insights (`USD/MT`, `INR/MT`, `AUD/MT`), combine SQL monthly/quarterly aggregations with Excel dashboards, and pair quantitative trends with verified USDA and Meat & Livestock Australia (MLA) market research.
+1. **Standardize multi-source datasets:** Combine CBOT/ICE/CME commodity futures (`Wheat`, `Corn`, `Soybeans`, `Sugar`, `Live Cattle`), FX pairs (`USD/INR`, `AUD/USD`, `USD/BRL`), freight/energy proxy (`WTI Crude Oil`, `DXY`), and **World Bank Open Data** production & food trade indicators (`USA`, `AUS`, `BRA`, `IND`, `UKR`, `ARG`, `CHN`).
+2. **Audit data quality:** Standardize dates (`YYYY-MM-DD`), convert mixed units (`cents/bushel`, `cents/lb`) to `USD/MT`, `INR/MT`, `AUD/MT`, and `BRL/MT`, log cross-market holiday gaps, and flag IQR + Z-score (`|z| > 3`) outliers.
+3. **Run SQL analytics:** Execute multi-table SQL queries (`JOIN`, `GROUP BY`, `HAVING`, `CASE WHEN`, `LAG()`, `RANK()`) including **Quarterly FX Impact Attribution** (separating commodity USD moves from local INR currency moves).
+4. **Build Excel dashboards & verified market notes:** Deliver a 7-sheet Excel workbook with dynamic formulas, conditional formatting, and charts, paired with an **AI Research Verification Log** cross-checked against **November 2026 USDA WASDE** and **Meat & Livestock Australia (MLA)** reports.
 
 ## Repository Structure
 ```text
 food-commodity-market-analysis/
 ├── data/
-│   ├── raw/                  # Raw downloaded futures & FX data (2022–2026)
-│   └── processed/            # Cleaned CSVs, QA audit log, and SQLite database
+│   ├── raw/                  # Raw futures, FX/macro & World Bank production/trade CSVs
+│   └── processed/            # Standardized CSVs, QA audit & 5-table SQLite database
 ├── sql/
-│   └── commodity_aggregations.sql   # JOIN, GROUP BY, HAVING, CASE, and LAG() queries
+│   └── commodity_aggregations.sql   # 5 analytical queries (Monthly, FX Attribution, Regimes, Shocks, Trade)
 ├── scripts/
-│   ├── 00_fetch_market_data.py      # Reproducible data download via yfinance
-│   ├── 01_clean_and_standardize.py  # Unit/FX standardization, QA & outlier detection
-│   ├── 02_run_sql_aggregations.py   # Runs SQL queries & exports CSV summaries
-│   └── 03_build_excel_report.py     # Builds Excel workbook with formulas & charts
+│   ├── 00_fetch_market_data.py      # Reproducible yfinance + World Bank API ingestion
+│   ├── 01_clean_and_standardize.py  # Unit/FX standardization, rolling vol & QA audit
+│   ├── 02_run_sql_aggregations.py   # Runs SQL suite & exports CSVs
+│   └── 03_build_excel_report.py     # Builds 7-sheet Excel workbook & PNG charts
+├── tests/
+│   └── test_pipeline.py             # pytest QA & SQL-vs-Pandas reconciliation tests
 ├── reports/
-│   ├── Food_Commodity_Market_Analysis.xlsx  # Multi-sheet workbook + Excel charts
-│   ├── Weekly_Market_Note.md                # Sourcing desk weekly market note
-│   ├── commodity_trends.png                 # Trend visualization
-│   └── sql_*.csv                            # Monthly, quarterly & outlier SQL outputs
+│   ├── Food_Commodity_Market_Analysis.xlsx  # Live Excel workbook + charts
+│   ├── Data_Quality_Audit.md                # Full ingestion, gap & outlier audit
+│   ├── Weekly_Market_Note.md                # CFCO-style sourcing & FX brief
+│   ├── commodity_trends.png                 # Prices + WTI Crude freight proxy chart
+│   ├── production_trade_overview.png        # Global cereal output & net food trade chart
+│   └── sql_*.csv                            # All 5 SQL query exports
 └── docs/
-    └── AI_Research_Verification_Log.md      # AI claim vs. primary source audit
+    └── AI_Research_Verification_Log.md      # Quantitative USDA WASDE & MLA audit
 ```
 
-## Key Data Engineering & Analysis Steps
-1. **Standardization:** Converted mixed commodity units (`US cents/bushel` for Wheat/Corn/Soybeans; `US cents/lb` for Sugar/Live Cattle) into `USD/MT`, then merged daily `USD/INR` and `AUD/USD` FX rates (forward-filling market holidays) to compute `INR/MT` and `AUD/MT`.
-2. **Data Quality & Outlier Checks:** Validated missing values, non-positive prices, and duplicates; flagged price-level outliers via **IQR (`1.5 * IQR`)** and daily return spikes via **Z-score (`|z| > 3`)**.
-3. **SQL Analytics (`sqlite3`):** Normalized schema (`dim_commodities`, `dim_fx_rates`, `fact_daily_prices`) queried with `INNER JOIN`, `LEFT JOIN`, `GROUP BY`, `HAVING`, `CASE WHEN`, and `LAG()` window functions for MoM and QoQ % changes.
-4. **Excel Reporting:** Generated `Food_Commodity_Market_Analysis.xlsx` with live dynamic formulas (`COUNTIF`, `AVERAGEIF`, `MAXIFS`, `MINIFS`, `IFERROR`), a pivot-ready monthly matrix, and embedded Line/Bar charts.
-5. **AI Research Verification:** Logged AI-assisted summaries alongside primary USDA WASDE and MLA reports, verifying claims and flagging tariff/quota nuances and data limitations.
-
 ![Commodity Price Trends](reports/commodity_trends.png)
+![Production and Trade Overview](reports/production_trade_overview.png)
 
-## How to Reproduce
+## Reproduce & Test
 ```bash
 pip install -r requirements.txt
 python scripts/00_fetch_market_data.py
 python scripts/01_clean_and_standardize.py
 python scripts/02_run_sql_aggregations.py
 python scripts/03_build_excel_report.py
+python -m pytest -v
 ```
